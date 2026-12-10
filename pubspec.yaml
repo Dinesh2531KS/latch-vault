@@ -1,0 +1,203 @@
+name: password_manager
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  flutter_riverpod: ^3.5.0
+  cryptography: ^2.9.0
+  flutter_secure_storage: ^11.2.0
+  drift: ^2.35.4
+  sqlite3_flutter_libs: ^0.6.0+eol
+  path_provider: ^2.1.6
+  uuid: ^4.6.0
+  local_auth: ^3.0.2
+  google_fonts: ^9.0.0
+  flutter_lucide: ^1.87.0
+  share_plus: ^13.3.1
+  file_picker: ^13.5.0
+  flutter_local_notifications: ^23.0.4
+  timezone: ^0.11.2
+  icons_launcher: ^3.1.0
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+  build_runner: ^2.17.1
+  drift_dev: ^2.35.3
+  flutter_launcher_icons: ^0.14.4
+  rename_app: ^1.6.7
+  package_rename_plus: ^1.11.0
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 23
+  adaptive_icon_background: "#6C3CE9"
+  adaptive_icon_foreground: "assets/images/app_icon_foreground.png"
+  adaptive_icon_monochrome: "assets/images/app_icon_foreground.png"
+  remove_alpha_ios: true
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+
+    - "assets/images/app_icon.png"
+    - "assets/images/app_icon_foreground.png"
+    # ==============================
+    # APPS, WEBSITES & TECHNOLOGY
+    # ==============================
+
+    - "assets/images/logos/apps/adobe.png"
+    - "assets/images/logos/apps/amazon.png"
+    - "assets/images/logos/apps/apple.png"
+    - "assets/images/logos/apps/canva.png"
+    - "assets/images/logos/apps/chatGPT.png"
+    - "assets/images/logos/apps/claude.png"
+    - "assets/images/logos/apps/coursera.png"
+    - "assets/images/logos/apps/discord.png"
+    - "assets/images/logos/apps/dropbox.png"
+    - "assets/images/logos/apps/epic.png"
+    - "assets/images/logos/apps/facebook.png"
+    - "assets/images/logos/apps/flipkart.png"
+    - "assets/images/logos/apps/github.png"
+    - "assets/images/logos/apps/google.png"
+    - "assets/images/logos/apps/groww.png"
+    - "assets/images/logos/apps/instagram.png"
+    - "assets/images/logos/apps/linkedin.png"
+    - "assets/images/logos/apps/mccafe.png"
+    - "assets/images/logos/apps/microsoft.png"
+    - "assets/images/logos/apps/netflix.png"
+    - "assets/images/logos/apps/norton.png"
+    - "assets/images/logos/apps/openAi.png"
+    - "assets/images/logos/apps/paypal.png"
+    - "assets/images/logos/apps/reddit.png"
+    - "assets/images/logos/apps/samsung.png"
+    - "assets/images/logos/apps/snapchat.png"
+    - "assets/images/logos/apps/spotify.png"
+    - "assets/images/logos/apps/steam.png"
+    - "assets/images/logos/apps/udemy.png"
+    - "assets/images/logos/apps/x.png"
+    - "assets/images/logos/apps/zohoWP.png"
+    - "assets/images/logos/apps/zoom.png"
+
+    # ==============================
+    # BANK LOGOS
+    # ==============================
+
+    - "assets/images/logos/bank/airtelPB.png"
+    - "assets/images/logos/bank/au.png"
+    - "assets/images/logos/bank/axis.png"
+    - "assets/images/logos/bank/bob.png"
+    - "assets/images/logos/bank/boi.png"
+    - "assets/images/logos/bank/canara.png"
+    - "assets/images/logos/bank/cbi.png"
+    - "assets/images/logos/bank/citi.png"
+    - "assets/images/logos/bank/cub.png"
+    - "assets/images/logos/bank/dbs.png"
+    - "assets/images/logos/bank/equi.png"
+    - "assets/images/logos/bank/esaf.png"
+    - "assets/images/logos/bank/federal.png"
+    - "assets/images/logos/bank/hdfc.png"
+    - "assets/images/logos/bank/hsbc.png"
+    - "assets/images/logos/bank/icici.png"
+    - "assets/images/logos/bank/idbi.png"
+    - "assets/images/logos/bank/idfc.png"
+    - "assets/images/logos/bank/indian.png"
+    - "assets/images/logos/bank/indianOver.png"
+    - "assets/images/logos/bank/indianPPB.png"
+    - "assets/images/logos/bank/indus.png"
+    - "assets/images/logos/bank/jioPB.png"
+    - "assets/images/logos/bank/JSFB.png"
+    - "assets/images/logos/bank/karnataka.png"
+    - "assets/images/logos/bank/kotak.png"
+    - "assets/images/logos/bank/kvb.png"
+    - "assets/images/logos/bank/maharashtraB.png"
+    - "assets/images/logos/bank/pnb.png"
+    - "assets/images/logos/bank/punjab&sdind.png"
+    - "assets/images/logos/bank/rbl.png"
+    - "assets/images/logos/bank/sbi.png"
+    - "assets/images/logos/bank/sob.png"
+    - "assets/images/logos/bank/standardC.png"
+    - "assets/images/logos/bank/tmb.png"
+    - "assets/images/logos/bank/uco.png"
+    - "assets/images/logos/bank/ujjivan.png"
+    - "assets/images/logos/bank/union.png"
+    - "assets/images/logos/bank/yes.png"
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
